@@ -1,0 +1,38 @@
+name: aplikasimanajemenproduct
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Tambahkan sqflite karena DBHelper kamu menggunakan ini
+  sqflite: ^2.3.0 
+  path: ^1.9.0
+  intl: ^0.19.0 # Update ke versi terbaru agar stabil
+  image_picker: ^1.0.7
+  fl_chart: ^0.68.0
+  pdf: ^3.10.7
+  printing: ^5.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  # Launcher icons biasanya diletakkan di dev_dependencies
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo/ideogram-v3.0_buatkan_saya_logo_APLIKASI_MANAJEMEN_PRODUK_MODERN-0.jpg
+
+# Pindahkan ke luar blok flutter (sejajar dengan dependencies)
+flutter_launcher_icons:
+  android: true # Ubah ke true jika ingin menggunakan nama default
+  ios: true
+  image_path: "assets/logo/ideogram-v3.0_buatkan_saya_logo_APLIKASI_MANAJEMEN_PRODUK_MODERN-0.jpg"
+  adaptive_icon_background: "#ffffff"
